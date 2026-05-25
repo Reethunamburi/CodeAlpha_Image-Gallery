@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Responsive Image Gallery</h1>
+
+    <div class="filters">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('cars')">Cars</button>
+    </div>
+    <div class="gallery">
+        <div class="image nature">
+            <img src="images/img1.jpg" alt="">
+        </div>
+        <div class="image cars">
+            <img src="images/img2.jpg" alt="">
+        </div>
+        <div class="image nature">
+            <img src="images/img3.jpg" alt="">
+        </div>
+        <div class="image cars">
+            <img src="images/img4.jpg" alt="">
+    </div>
+    <div class="lightbox" id="lightbox">
+
+        <span class="close">&times;</span>
+        <span class="prev">&#10094;</span>
+        <img class="lightbox-img" id="lightbox-img">
+        <span class="next">&#10095;</span>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
